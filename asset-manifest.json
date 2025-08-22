@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/portfolio_generator/static/css/main.d7ebeeac.css",
+    "main.js": "/portfolio_generator/static/js/main.c1508ebc.js",
+    "index.html": "/portfolio_generator/index.html",
+    "main.d7ebeeac.css.map": "/portfolio_generator/static/css/main.d7ebeeac.css.map",
+    "main.c1508ebc.js.map": "/portfolio_generator/static/js/main.c1508ebc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d7ebeeac.css",
+    "static/js/main.c1508ebc.js"
+  ]
+}
